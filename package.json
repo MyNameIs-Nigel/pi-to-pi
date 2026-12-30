@@ -1,0 +1,15 @@
+{
+  "name": "pi-to-pi",
+  "version": "0.1.0",
+  "description": "Pair pi agents on one machine or across a LAN and have them work as a team with a lead",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "files": ["src", "roles", "README.md"],
+  "pi": { "extensions": ["./src/index.ts"] },
+  "scripts": { "test": "node --test test/*.test.ts" },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
