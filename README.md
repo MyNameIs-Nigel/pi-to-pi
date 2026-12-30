@@ -38,6 +38,8 @@ For a lead to assign building work, the builder has to trust the lead with `full
 
 After that, just talk to the lead: *"Plan the settings page, have mate build it, and review the result."*
 
+There are ready-made prompts to try in [`examples/`](examples).
+
 ## Commands
 
 | | |
